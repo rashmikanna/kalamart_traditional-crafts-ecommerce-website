@@ -1,0 +1,8 @@
+{% autoescape off %}Hi {{ user.username }},
+
+Please activate your account by clicking the link below:
+
+{{ activation_link }}
+
+Thank you for registering with KalaMart.
+{% endautoescape %}

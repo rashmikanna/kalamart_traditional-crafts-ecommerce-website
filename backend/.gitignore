@@ -1,0 +1,40 @@
+#gitignore
+
+#ignore virtualenv
+venv*/
+.venv/
+
+
+#ignore local environment file
+.env
+.env.*.local
+
+
+#ignore local SQLite DB
+db.sqlite3
+
+#python cache
+__pycache__/
+*.pyc
+
+
+#node (frontend)
+node_modules/
+build/
+
+#media/uploads
+media/
+private_media/
+
+#static files (collected)
+staticfiles/
+
+#IDE & OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/.env
